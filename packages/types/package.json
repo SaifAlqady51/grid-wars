@@ -16,7 +16,7 @@
   ],
   "scripts": {
     "generate-types": "node ./scripts/swagger-generate-types.js",
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "devDependencies": {
     "rimraf": "^3.0.2",
